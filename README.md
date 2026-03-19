@@ -4,9 +4,9 @@
 
 ---
 
-## 🚀 What is LegalEase AI?
+## 🚀 What is Janson AI?
 
-LegalEase AI is an intelligent platform that helps users decode complicated legal documents effortlessly. Instead of struggling with difficult terms and long clauses, users can upload their documents and instantly receive clear, simplified explanations.
+Janson AI is an intelligent platform that helps users decode complicated legal documents effortlessly. Instead of struggling with difficult terms and long clauses, users can upload their documents and instantly receive clear, simplified explanations.
 
 Whether it's contracts, agreements, or policies — LegalEase AI makes legal content understandable for everyone.
 
@@ -73,9 +73,9 @@ LegalEase_AI/
 ## 🚀 Setup Guide
 
 ### Clone the repository
-git clone https://github.com/your-username/LegalEase_AI.git
+git clone https://github.com/your-username/JansonAi_Legal_Analyser.git
 
-cd LegalEase_AI
+cd JansonAi_Legal_Analyser
 
 
 ### Run Backend
